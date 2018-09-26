@@ -1,8 +1,8 @@
 # Documentation
 
-Ci-dessous se trouve une liste des différents liens qui pourrait s'avérer utile lors du développement
+This page contains a list of documentation links that is useful for the web developpement.
 
-## Laravel et ses utilitaires
+## Laravel and its utilities
 * [Laravel](https://laravel.com/docs/5.7)
 * [Blade](https://laravel.com/docs/5.7/blade)
 * [Artisan](https://laravel.com/docs/5.6/artisan)
