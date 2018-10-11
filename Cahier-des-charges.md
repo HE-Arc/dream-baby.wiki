@@ -40,12 +40,10 @@ Un profil de chercheurs peut être composé d'une personne seule ou un couple ma
 * Mode aléatoire avec option sélective (exclure des caractèristiques)
 * Recherche par critères
 * Prise en compte du historique des swipe (pas proposer 2 fois les mêmes personnes)
-* Système de messagerie
-* Pouvoir bloquer des comptes (éviter de se faire spamer)
-
 
 ### Secondaires
-
+* Système de messagerie
+* Pouvoir bloquer des comptes (éviter de se faire spamer)
 * Poser une question à un donneur sur son profil public
 * Répondre aux questions posés
 * Animations
