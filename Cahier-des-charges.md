@@ -18,13 +18,12 @@ Les profils donneurs contiendront les informations suivantes (pas toutes seront 
 * Couleur de peau
 * Couleur de cheveux
 * Couleur des yeux
+* Description (l'utilisateur peut y mettre ce qu'il veut)
 
 Les profils chercheurs auront quant à eux un profil différent. Ces derniers contiendront :
 
 * Photo
-* Etat civil
-* Profession
-* Lieux d'habitation
+* Description (l'utilisateur peut y mettre ce qu'il veut)
 * Choix d'anonymat
 
 Un profil de chercheurs peut être composé d'une personne seule ou un couple mais le compte est unique.
