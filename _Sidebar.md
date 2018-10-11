@@ -1,3 +1,3 @@
 # Organization
 
-[ ] task one
+*[ ] task one
