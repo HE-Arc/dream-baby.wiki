@@ -1,13 +1,14 @@
 # Documentation
 
-Cette page contient une liste de divers liens qui ont été utilisé lors du développement du projet web.
+Cette page contient une liste de divers liens qui ont été utilisés lors du développement du projet web.
 
-## Laravel et ces utilitaires
+## Laravel et ses utilitaires
 
 * [Cheatsheet](https://summerblue.github.io/laravel5-cheatsheet/#)
 * [Laravel](https://laravel.com/docs/5.7)
 * [Blade](https://laravel.com/docs/5.7/blade)
-* [Artisan](https://laravel.com/docs/5.6/artisan)
+* [Artisan](https://laravel.com/docs/5.7/artisan)
+* [Eloquent](https://laravel.com/docs/5.7/eloquent)
 * [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 * [Ngrok](https://ngrok.com/)
 

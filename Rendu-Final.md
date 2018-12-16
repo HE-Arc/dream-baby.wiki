@@ -6,7 +6,7 @@ L'application est disponible à cette adresse: [https://dreamdaddy.srvz-webapp.h
 ## Changement par rapport au cahier des charges originel
 
 ### Donneurs
-* L'état civil, l'éducation et les antécédents judiciaires n'ont pas été ajouter aux informations car nous en avions prévu un peu trop et avons du faire un tri.
+* L'état civil, l'éducation et les antécédents judiciaires n'ont pas été ajoutés aux informations car nous en avions prévu un peu trop et avons dû faire un tri.
 
 ### Chercheurs
 * Le choix d'anonymat a été implémenté sur les questions posés au donneurs.
@@ -23,8 +23,8 @@ Quelques animations simples sont aussi visibles sur l'application.
 
 ![databaseVfinal](https://cdn.discordapp.com/attachments/523875888497164319/523900586597548032/db.png)
 
-Les tables `eye_colors`, `hair_colors` et `ethnicities` n'était pas prévues dans la conception, mais serve à garder les valeurs possibles pour la couleur des yeux, la couleur des cheveux et l’ethnicité.  
-De plus la gestion des critères de tri des chercheurs se fait avec les tables `criterias`, également non-prévues dans la conception. Ces tables servent à faire la liaison entre les choix de critères des chercheurs et les valeurs existante pour ces critères dans la database.
+Les tables `eye_colors`, `hair_colors` et `ethnicities` n'étaient pas prévues dans la conception, mais servent à garder les valeurs possibles pour la couleur des yeux, la couleur des cheveux et l’ethnicité.  
+De plus la gestion des critères de tri des chercheurs se fait avec les tables `criterias`, également non-prévues dans la conception. Ces tables servent à faire la liaison entre les choix de critères des chercheurs et les valeurs existante pour ces critères dans la database (mode whitelist).
 
 ## Marche à suivre pour la mise en production
 
@@ -34,6 +34,6 @@ De plus la gestion des critères de tri des chercheurs se fait avec les tables `
 4) Aller dans app/config et executer `cp ../../app.php app.php` qui va remplacer le fichier `app.php` par sa sauvegarde sur le server
 5) Toujours dans app/config, executer `cp ../../database.php database.php` pour remplacer le fichier `database.php` par sa sauvegarde sur le server
 6) Executer `composer install` pour installer les packets php
-7) Executer `npm install` pour installer les packets nodejs
+7) Executer `npm install` pour installer les packets npm
 8) Executer `npm run prod` pour compiler le scss et le javascript en mode production
-9) Executer `php artisan migrate:refresh --seed` si la base de données est déjà remplie (attention supprime tout ce qui a été ajouté par les utilisateurs) ou alors executer `php artisan migrate --seed` si la database est vide.
+9) Executer `php artisan migrate:refresh --seed` si la base de données est déjà remplie (attention: supprime tout ce qui a été ajouté par les utilisateurs) ou alors executer `php artisan migrate --seed` si la database est vide.
