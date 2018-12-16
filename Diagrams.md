@@ -2,20 +2,22 @@
 
 Cette page contient divers diagrammes utiles et descriptifs du projet. 
 
-## Mock-up
+## Mock-up 
+
+Les différents écrans présentés ici sont donc les premières versions de ce à quoi le site devait ressembler. Ils ne sont plus à jour.
 
 #### Home
 
-![home mockup](https://github.com/HE-Arc/dream-baby/blob/master/diagrams/mockups/Home.png)
+![home mockup](https://cdn.discordapp.com/attachments/523875888497164319/523876003521757184/Home.png)
 
-#### Searcher logged in
+#### Seeker logged in
 
-![](https://github.com/HE-Arc/dream-baby/blob/master/diagrams/mockups/SearcherLoggedIn.png)
+![HomeSeeker](https://cdn.discordapp.com/attachments/523875888497164319/523876009880059905/SearcherLoggedIn.png)
 
 #### Searching Donnors
 
-![](https://github.com/HE-Arc/dream-baby/blob/master/diagrams/mockups/SearchingDonnors.png)
+![Swipe](https://cdn.discordapp.com/attachments/523875888497164319/523876012514213888/SearchingDonnors.png)
 
 #### Profil Options
 
-![](https://github.com/HE-Arc/dream-baby/blob/master/diagrams/mockups/ProfilOptions.png)
+![MyProfil](https://cdn.discordapp.com/attachments/523875888497164319/523876008491876372/ProfilOptions.png)
