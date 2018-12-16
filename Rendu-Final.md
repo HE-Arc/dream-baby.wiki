@@ -23,6 +23,9 @@ Quelques animations simples sont aussi visibles sur l'application.
 
 ![databaseVfinal](https://cdn.discordapp.com/attachments/523875888497164319/523900586597548032/db.png)
 
+Les tables `eye_colors`, `hair_colors` et `ethnicities` n'était pas prévues dans la conception, mais serve à garder les valeurs possibles pour la couleur des yeux, la couleur des cheveux et l’ethnicité.  
+De plus la gestion des critères de tri des chercheurs se fait avec les tables `criterias`, également non-prévues dans la conception. Ces tables servent à faire la liaison entre les choix de critères des chercheurs et les valeurs existante pour ces critères dans la database.
+
 ## Marche à suivre pour la mise en production
 
 1) Se connecter en ssh au serveur depuis le réseau interne de la HE-Arc: `ssh poweruser@srvz-webapp.he-arc.ch –p2255`
