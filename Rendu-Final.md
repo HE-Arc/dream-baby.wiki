@@ -26,6 +26,9 @@ Quelques animations simples sont aussi visibles sur l'application.
 Les tables `eye_colors`, `hair_colors` et `ethnicities` n'étaient pas prévues dans la conception, mais servent à garder les valeurs possibles pour la couleur des yeux, la couleur des cheveux et l’ethnicité.  
 De plus la gestion des critères de tri des chercheurs se fait avec les tables `criterias`, également non-prévues dans la conception. Ces tables servent à faire la liaison entre les choix de critères des chercheurs et les valeurs existante pour ces critères dans la database (mode whitelist).
 
+## Documentation phpdoc
+Des commentaires respectant le format phpdoc ont été écrit dans le code php, si le lecteur y tient il a la possibilité de la générer
+
 ## Marche à suivre pour la mise en production
 
 1) Se connecter en ssh au serveur depuis le réseau interne de la HE-Arc: `ssh poweruser@srvz-webapp.he-arc.ch –p2255`
