@@ -19,6 +19,10 @@ Ces objectifs étant à implémenter uniquement si le temps le permettait, voici
 
 Quelques animations simples sont aussi visibles sur l'application.
 
+#### Version finale de la base de données
+
+![databaseVfinal](https://cdn.discordapp.com/attachments/523875888497164319/523900586597548032/db.png)
+
 ## Marche à suivre pour la mise en production
 
 1) Se connecter en ssh au serveur depuis le réseau interne de la HE-Arc: `ssh poweruser@srvz-webapp.he-arc.ch –p2255`

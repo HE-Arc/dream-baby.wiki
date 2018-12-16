@@ -27,3 +27,7 @@ Les différents écrans présentés ici sont donc les premières versions de ce 
 #### Première version de la base de données
 
 ![databaseV0](https://cdn.discordapp.com/attachments/523875888497164319/523878560956678145/databaseV1.png)
+
+#### Version finale de la base de données
+
+![databaseVfinal](https://cdn.discordapp.com/attachments/523875888497164319/523900586597548032/db.png)
