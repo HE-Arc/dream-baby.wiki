@@ -1,6 +1,6 @@
 # Diagrams
 
-This page contains divers useful & describing diagrams. 
+Cette page contient divers diagrammes utiles et descriptifs du projet. 
 
 ## Mock-up
 
