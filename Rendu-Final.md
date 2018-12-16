@@ -9,7 +9,7 @@ L'application est disponible à cette adresse: [https://dreamdaddy.srvz-webapp.h
 * L'état civil, l'éducation et les antécédents judiciaires n'ont pas été ajouter aux informations car nous en avions prévu un peu trop et avons du faire un tri.
 
 ### Chercheurs
-* Le choix d'anonymat à pour finir pas été implémenté car cela demandait trop d'efforts pour le temps à disposition, nous avons préféré nous concentrer sur l'amélioration des fonctionnalités existantes.
+* Le choix d'anonymat a été implémenté sur les questions posés au donneurs.
 * La photo du chercheur étant inutile, nous avons décidé de ne pas l'implémenter. La photo du donneur est beaucoup plus importante.
 
 ### Objectifs secondaires
