@@ -1,12 +1,13 @@
-# Presentation
-
-## Introduction
+---
+author: Kim Aurore Biloni, Célien Donzé, Sergiy Goloviatinski
+title: Dream Baby
+date: 19.12.2018
+---
+# Dream Baby
 
 ~ page de titre avec logo ~
 
-* Projet laravel, fait en x semaines
-
-## Qu'est-ce que c'est
+# Qu'est-ce que c'est
 
 * Tinder de donneurs de sperme et d'ovules
 * Idée provenant du site INeedAnAppFor -> petit screen du site
@@ -15,40 +16,40 @@
   * beaucoup de démarche
   * sujet sensible, controversé
 
-## Démonstration
+# Démonstration
 
-Définir l'ordre des fonctionnalités
+* Définir l'ordre des fonctionnalités
 
-## Architecture / différents rôles
+# Architecture / différents rôles
 
 * Donneur et leurs propriétés
 * Seeker et leurs propriétés
 
-## Swipe -> centré seeker
+# Swipe -> centré seeker
 
 * requêtes ajax
 * sergiy fait le reste
 
-## Filtrage des criètres
+# Filtrage des criètres
 
 * qu'est-ce qu'on propose -> référence aux vues
 * comment on les filtre
 
-## Image Centré donor
+# Image centrée donor
 
 * Célien
 
-## Questions
+# Questions
 
 * mettre en relation
 * Confidentialité -> questions disponibles qu'aux swipers positifs
 * Possibilité de suppression des questions posées ou répondues
 
-## Conclusion / Améliorations
+# Conclusion / Améliorations
 
 * Intégrer les entités officielles (prendre contact avec l'entité pour commencer les démarches)
 * Possibiltés de messages privés (blocage utilisateur) (actuellement question réponse)
 * Notifications pour les questions
 * Ratio like/dislike pour les donners
 
-Voir le reste dans le cahier des charges
+* Voir le reste dans le cahier des charges
