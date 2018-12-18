@@ -3,10 +3,6 @@ author: Kim Aurore Biloni, Célien Donzé, Sergiy Goloviatinski
 title: Dream Baby
 date: 19.12.2018
 ---
-# Dream Baby
-
-~ page de titre avec logo ~
-
 # Qu'est-ce que c'est
 
 * Tinder de donneurs de sperme et d'ovules
