@@ -5,6 +5,3 @@ generate:
 
 compile-scss:
 	sass ./sass/app.scss ./slides.css
-
-update-npm:
-	npm install

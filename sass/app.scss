@@ -13,6 +13,8 @@
 .title {
   color: $darker_orange !important;
   font-size: 2.25rem;
+  font-family: 'Nunito' !important;
+  text-transform: none !important;
 }
 
 /* Background */
@@ -23,6 +25,7 @@ body {
 
 .slide {
   color: $dark_taupe;
+  font-family: 'Nunito';
 }
 
 .author {
@@ -46,6 +49,8 @@ h2 {
   color: #ef593a !important;
   vertical-align: top !important;
   margin-bottom: 5% !important;
+  font-family: 'Nunito' !important;
+  text-transform: none !important;
 }
 
 section {
