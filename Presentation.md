@@ -29,7 +29,7 @@
 
 ## Rôles
 
-* _Loggin only_
+* _Login only_
 * Deux types d'utilisateurs
 * Requêtes et accés aux pages adaptées au type
 
