@@ -1,11 +1,5 @@
 @import url("https://fonts.googleapis.com/css?family=Nunito");
-
-body {
-  background-color: #ffd6c3;
-}
-
 * {
-  color: #54A4A6;
   box-sizing: border-box;
 }
 
@@ -13,14 +7,32 @@ body {
 .title {
   color: #ef593a !important;
   font-size: 2.25rem;
-  transition: 1s;
 }
 
-.title:hover {
+/* Background */
+body {
+  background-color: #ffd6c3;
+}
+
+.slide {
   color: #47403d;
-  -ms-transform: skewX(-10deg);
-  transform: skewX(-10deg);
-  transition: 1s;
+}
+
+.author {
+  color: #47403d !important;
+}
+
+.date {
+  color: #47403d !important;
+}
+
+/* reveal */
+.reveal h2 {
+  color: #47403d;
+}
+
+.reveal .progress, .reveal .controls {
+  color: #6574cd;
 }
 
 h2 {
@@ -36,3 +48,12 @@ section {
   background-color: #fff6e9;
   border-radius: 10px;
 }
+
+#title-slide {
+  background-position: 50% 95%;
+  background-repeat: no-repeat;
+  background-size: 30%;
+  background-image: url(https://i.imgur.com/SNPHMwk.png);
+}
+
+/*# sourceMappingURL=slides.css.map */
